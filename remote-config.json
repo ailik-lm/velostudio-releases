@@ -1,0 +1,19 @@
+{
+  "buyAccount": {
+    "enabled": true,
+    "buttonText": "购买 Muse 账号",
+    "url": ""
+  },
+  "support": {
+    "enabled": true,
+    "title": "联系客服",
+    "wechat": "",
+    "url": ""
+  },
+  "announcement": {
+    "id": "2026-12-25-welcome",
+    "enabled": true,
+    "title": "欢迎使用微光工坊",
+    "content": "微光工坊永久免费提供使用，支持自由接入任意渠道购买的 Muse 账号，所有账号与数据仅保存在你的本地电脑。"
+  }
+}
